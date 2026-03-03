@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apicoltura Aurea - Miele Artigianale</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffdf8;
+    color: #2d2d2d;
+    overflow-x: hidden;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+section {
+    padding: 100px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HERO */
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("https://images.unsplash.com/photo-1471943311424-646960669fbc") center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+header h1 {
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+header p {
+    font-size: 1.3rem;
+    margin-bottom: 40px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border-radius: 40px;
+    background: #f4b400;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #d89e00;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    font-size: 1.1rem;
+}
+
+/* PRODUCTS */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 60px;
+}
+
+.card {
+    background: rgba(255,255,255,0.7);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    transition: 0.4s ease;
+    text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.12);
+}
+
+.price {
+    font-size: 1.4rem;
+    margin: 15px 0;
+    font-weight: 600;
+    color: #f4b400;
+}
+
+/* CTA */
+
+.cta {
+    background: linear-gradient(135deg, #f4b400, #ffcc33);
+    text-align: center;
+    color: white;
+    border-radius: 30px;
+    padding: 80px 20px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 80px;
+}
+
+@media(max-width:768px){
+    header h1 {
+        font-size: 2.5rem;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="fade-in">
+        <h1>Apicoltura Aurea</h1>
+        <p>Miele artigianale di alta qualità, prodotto con passione familiare dal 1985</p>
+        <a href="#shop" class="btn">Scopri lo Shop</a>
+    </div>
+</header>
+
+<section class="about fade-in" style="animation-delay:0.3s;">
+    <h2>Tradizione e Natura</h2>
+    <p>
+        Siamo una piccola realtà familiare che cura ogni alveare con rispetto e attenzione.
+        Produciamo miele puro, estratto a freddo, senza trattamenti industriali.
+        Ogni vasetto racconta la storia del nostro territorio.
+    </p>
+</section>
+
+<section id="shop" class="fade-in" style="animation-delay:0.6s;">
+    <h2 style="text-align:center;">Il Nostro Shop</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <h3>Miele Millefiori</h3>
+            <p>Dolce e avvolgente, perfetto per colazioni naturali.</p>
+            <div class="price">€8,90</div>
+            <a href="#" class="btn">Aggiungi al carrello</a>
+        </div>
+
+        <div class="card">
+            <h3>Miele di Acacia</h3>
+            <p>Chiaro e delicato, ideale per tisane e dolci raffinati.</p>
+            <div class="price">€10,90</div>
+            <a href="#" class="btn">Aggiungi al carrello</a>
+        </div>
+
+        <div class="card">
+            <h3>Miele di Castagno</h3>
+            <p>Intenso e aromatico, per palati decisi.</p>
+            <div class="price">€9,90</div>
+            <a href="#" class="btn">Aggiungi al carrello</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta fade-in" style="animation-delay:0.9s;">
+    <h2>Vuoi visitare il nostro apiario?</h2>
+    <p>Organizziamo visite guidate e degustazioni su prenotazione.</p>
+    <br>
+    <a href="mailto:info@apicolturaaurea.it" class="btn" style="background:white;color:#f4b400;">Contattaci</a>
+</section>
+
+<footer>
+    © 2026 Apicoltura Aurea | Azienda Agricola Apistica
+</footer>
+
+</body>
+</html>
